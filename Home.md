@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<device>
+      <deviceProtocol>SIP</deviceProtocol>
+      <sshUserId>root</sshUserId>
+      <sshPassword>cisco</sshPassword>
+      <devicePool>
+            <dateTimeSetting>
+                  <dateTemplate>D-M-Y</dateTemplate>
+                  <timeZone>E. Australia Standard Time</timeZone>
+                  <ntps>
+                        <ntp>
+                              <name>172.17.0.14</name>
+                              <ntpMode>Unicast</ntpMode>
+                        </ntp>
+                  </ntps>
+            </dateTimeSetting>
+            <callManagerGroup>
+                  <members>
+                        <member priority="0">
+                              <callManager>
+                                    <processNodeName>10.240.230.151</processNodeName>
+                                    <ports>
+                                          <sipPort>5060</sipPort>
+                                    </ports>
+                              </callManager>
+                        </member>
+                  </members>
+            </callManagerGroup>
+      </devicePool>
+      <sipProfile>
+            <sipProxies>
+                  <registerWithProxy>true</registerWithProxy>
+            </sipProxies>
+            <preferredCodec>g711alaw</preferredCodec>
+            <phoneLabel>AG151</phoneLabel>
+            <sipLines>
+                  <line button="1">
+                        <featureID>9</featureID>
+                        <featureLabel>AG151</featureLabel>
+                        <proxy>109.126.0.106</proxy>
+                        <port>5060</port>
+                        <authName>AG151</authName>
+                        <displayName>AG151</displayName>
+                        <name>AG151</name>
+                        <authPassword>vlkA2002</authPassword>
+                        <messageWaitingLampPolicy>3</messageWaitingLampPolicy>
+                        <messagesNumber>4000</messagesNumber>
+                  </line>
+            </sipLines>
+            <dialTemplate>dialplan.xml</dialTemplate>
+      </sipProfile>
+      <natEnabled>false</natEnabled>
+      <natAddress>10.240.230.151</natAddress>
+      <loadInformation>SIP41.8-2-1S</loadInformation>
+      <networkLocale>New_Zealand</networkLocale>
+      <networkLocaleInfo>
+            <name>New_Zealand</name>
+            <version>5.0(2)a</version>
+      </networkLocaleInfo>
+      <directoryURL>http://192.168.10.4/cisco/directory</directoryURL>
+      <servicesURL>http://192.168.10.4/cisco/directory</servicesURL>
+</device>
