@@ -1,4 +1,4 @@
-``<?xml version="1.0" ?>
+`<?xml version="1.0" ?>
 <device>
       <deviceProtocol>SIP</deviceProtocol>
       <sshUserId>root</sshUserId>
@@ -59,4 +59,4 @@
       </networkLocaleInfo>
       <directoryURL>http://192.168.10.4/cisco/directory</directoryURL>
       <servicesURL>http://192.168.10.4/cisco/directory</servicesURL>
-</device>
+</device>`
